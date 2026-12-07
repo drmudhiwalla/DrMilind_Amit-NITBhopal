@@ -39,7 +39,7 @@ export default function Header() {
     <div className="topbar">
       <div className="container top-inner desktop-topbar">
         <div className="top-contact">
-          <a href={`tel:${doctor.phone}`}><Phone size={15} aria-hidden="true" /> Call: +91 81206 50418</a>
+          <a href={`tel:${doctor.phone}`}><Phone size={15} aria-hidden="true" /> Call: +91 8638482340</a>
           <span className="top-divider" aria-hidden="true" />
           <a href={`https://wa.me/${doctor.whatsapp}`} target="_blank" rel="noopener noreferrer">WhatsApp</a>
         </div>

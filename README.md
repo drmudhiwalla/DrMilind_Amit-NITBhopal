@@ -57,7 +57,7 @@ Start the development server:
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3001](http://localhost:3001).
 
 ## Available Commands
 
@@ -78,7 +78,7 @@ SMTP_PORT=465
 SMTP_USER=your-sending-address@gmail.com
 SMTP_PASSWORD=your-app-password
 CLINIC_EMAIL=your-clinic-address@example.com
-NEXT_PUBLIC_WHATSAPP_NUMBER=918120650418
+NEXT_PUBLIC_WHATSAPP_NUMBER=918638482340
 NEXT_PUBLIC_SITE_URL=https://dr-milind-amit-nit-bhopal.vercel.app
 ```
 
